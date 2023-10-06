@@ -1,5 +1,14 @@
 # Install:
 
+## Dependancies (Do this before installing):
+_**Ensure you have:**_
+- Node.js 19.9.0 or higher -> https://nodejs.org/en
+- PM2 Installed **_GLOBALLY_** -> Run in any shell (CMD/Terminal) _AFTER_ installing Node.js: `npm i pm2 -g`
+
+***
+
+## Install
+
 1.   **_Firsly_** head over to [Releases](https://github.com/juaneth/bot.dev/releases/) on our GitHub, select the newest version and install the relevant version to your OS (currently just `bot.dev-[version].Setup.exe`).
 <img src="https://github.com/juaneth/bot.dev/assets/68202118/2c9291d9-cfc5-45cf-a6a1-8892dfedbee1" alt="drawing" width="70%"/>
 
