@@ -15,7 +15,8 @@ _**Ensure you have:**_
 ***
 
 2. _**Then**_ after running this executable a small window should pop up like this:
-<img src="https://github.com/juaneth/bot.dev/assets/68202118/033f5af8-c1ca-4538-8172-1a7af8ef43b0" alt="drawing" width="20%"/>
+<img src="https://github.com/juaneth/bot.dev/assets/68202118/cd6a6b36-8635-416e-8592-cf5cda97265a" alt="drawing" width="40%"/>
+
 
 ***
 
