@@ -40,7 +40,7 @@ _**Ensure you have:**_
 
 ***
 
-4. **_Once_** created,head over to `Bot` under the sidepanel, enter a username and profile picture **(both optional)**
+4. **_Once_** created, head over to `Bot` under the sidepanel, enter a username and profile picture **(both optional)**
 <img src="https://github.com/juaneth/bot.dev/assets/68202118/6e92ef56-fe56-4502-984c-6963f1ddfac9" alt="drawing" width="20%"/>
 
 <img src="https://github.com/juaneth/bot.dev/assets/68202118/014695f2-8c53-4517-aa40-f27054dc9c67" alt="drawing" width="70%"/>
@@ -53,5 +53,9 @@ _**Ensure you have:**_
 <img src="https://github.com/juaneth/bot.dev/assets/68202118/a34cd00b-1894-4dce-8fc1-46fa17e27f6e" alt="drawing" width="70%"/>
 
 ***
+
+6. _**Then**_ Input the token into bot.dev
+
+![image](https://github.com/juaneth/bot.dev/assets/68202118/109e5c59-781e-4b4c-a239-c54b61bfea77)
 
 
